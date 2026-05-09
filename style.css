@@ -1,0 +1,165 @@
+body
+{
+    background-color: black;
+    color: white;
+    font-family: "Zen Loop";
+    
+}
+
+a
+{
+    color: white;
+    text-decoration: none;
+    font-family: "Quicksand";
+}
+
+a
+{
+    color: white;
+    text-decoration: none;
+    transition: font-size 0.4s ease;
+}
+
+a:hover 
+{
+    font-size: 25px;
+}
+
+.nav_button
+{
+    margin: 15px;
+}
+
+#menu
+{
+    width:99%;
+    height:95px;
+    margin: auto;
+    background:#045455;
+    display:flex;
+    align-items:center;
+    text-align: left;
+    padding:25px;
+}
+
+
+
+#menu img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+}
+
+
+.seccion{
+    display:none;
+    padding-bottom: 100px;
+}
+
+
+.seccion:target{
+    display:block;
+    
+}
+
+#Inicio{
+    display:flex;
+}
+
+body:has(.seccion:target) #Inicio:not(:target){
+    display:none;
+}
+
+#titulo_inicio{
+    color: rgb(239, 8, 64);
+    font-size: 100px;
+    padding-left: 5%;
+}
+
+.inicio_seccion{
+    width:100%;
+    height:calc(100vh - 125px);
+    display:flex;
+}
+
+#logo_inicio{
+    width: 45%;
+    height: 45%;
+}
+
+
+
+.inicio_text{
+    width:52%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.inicio_text h1{
+    font-size:110px;
+    font-weight:normal;
+    font-weight: bold;
+    color: rgb(239, 8, 64);
+    margin-bottom:20px;
+}
+
+
+.hero-image{
+    width:48%;
+    overflow:hidden;
+}
+
+.hero-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+#mision_vision{
+   padding-bottom: 240px;
+   
+}
+
+#mision_vision img{
+    width: 15%;
+    height: 15%;
+    padding-left: 10%;
+    padding-top: 70px;
+}
+
+#mision_vision_h1{
+    background-color: rgb(239, 8, 64);
+    height: 90px;
+    width: 100%;
+    padding-left: 75px;
+    font-size: 35px;   
+}
+
+#container_misionvision{
+    display: flex;
+}
+
+#mision_vision p{
+   font-size: 30px;
+   width: 40%;
+    height: 25%;
+    padding-left: 10%;
+    padding-top: 130px;
+}
+
+#redes_sociales{
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    padding-left: 20px;
+    width: 100%;
+    background-color: rgb(117, 0, 21);
+
+}
+
+#redes_sociales_lista{
+    list-style-type: none;
+    
+}
